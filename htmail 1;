@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nexa Books | مكتبة الكتب الرقمية</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f1a;
+    color: white;
+}
+
+/* الهيدر */
+header {
+    background: linear-gradient(90deg, #6a00ff, #00d4ff);
+    padding: 20px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* القسم الرئيسي */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    color: #00d4ff;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #ccc;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #00d4ff;
+    color: black;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #6a00ff;
+    color: white;
+}
+
+/* الكتب */
+.books {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 40px;
+}
+
+.book {
+    background: #1c1c2e;
+    padding: 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.book:hover {
+    transform: scale(1.05);
+    background: #292945;
+}
+
+.book h3 {
+    color: #00d4ff;
+}
+
+/* الفوتر */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: #aaa;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+📚 Nexa Books - مكتبتك الرقمية الذكية
+</header>
+
+<section class="hero">
+<h1>ابدأ رحلتك في المعرفة</h1>
+<p>كتب رقمية، ملخصات، ودورات تعليمية في مكان واحد</p>
+<a href="#books" class="btn">تصفح الكتب</a>
+</section>
+
+<section id="books" class="books">
+
+<div class="book">
+<h3>الذكاء الاصطناعي</h3>
+<p>تعلم أساسيات AI من الصفر</p>
+<a href="#" class="btn">تحميل</a>
+</div>
+
+<div class="book">
+<h3>الربح من الإنترنت</h3>
+<p>طرق عملية لبناء دخل رقمي</p>
+<a href="#" class="btn">تحميل</a>
+</div>
+
+<div class="book">
+<h3>البرمجة للمبتدئين</h3>
+<p>ابدأ رحلتك في البرمجة بسهولة</p>
+<a href="#" class="btn">تحميل</a>
+</div>
+
+<div class="book">
+<h3>مشاريع بدون رأس مال</h3>
+<p>أفكار قوية لبناء دخل</p>
+<a href="#" class="btn">تحميل</a>
+</div>
+
+</section>
+
+<footer>
+© 2026 Nexa Books - جميع الحقوق محفوظة
+</footer>
+
+</body>
+</html>
